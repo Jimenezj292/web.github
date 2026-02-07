@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title> Identidad institucional</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif, sans-serif;
+    background:#eaf7f0;
+    font-size: 18px;
+}
+
+/* BANNER */
+.banner video{
+    width:130%;
+    height: 360px;
+    object-fit:cover;
+}
+
+/* MENÚ */
+nav{
+    background:#187999;
+    padding:12px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+/* SECCIONES */
+section{
+    display:none;
+    padding:30px;
+    background:white;
+    margin:25px;
+    border-radius:12px;
+    box-shadow:0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+section h2{
+    color:#358dc8;
+    text-align:center;
+}
+
+/* CONTENIDO CENTRADO */
+.contenido-centrado{
+    text-align:center;
+    max-width:800px;
+    margin:auto;
+}
+
+.contenido-centrado img{
+    width:100%;
+    max-width:500px;
+    margin-top:20px;
+    border-radius:10px;
+}
+/* GALERIA DE FOTOS */
+.galeria{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:10px;
+}
+ .galeria img {
+width: 100%;
+height: 300px;
+object-fit: cover;
+border-radius: 10px;
+box-shadow: 0 0 10px rgba(3, 64, 234, 0.2);s
+}
+</style>
+
+<script>
+
+function mostrarSeccion(id){
+    let secciones=document.querySelectorAll("section");
+    secciones.forEach(sec=>sec.style.display="none");
+    document.getElementById(id).style.display="block";
+}
+</script>
+</head>
+<body>
+
+
+<div id="contenido" style="display:block;">
+
+<!-- BANNER -->
+<div class="banner">
+<video autoplay muted loop>
+    <source src="video.mp4" type="video/mp4">
+</video>
+</div>
+
+<!-- MENÚ -->
+<nav>
+<a href="#" onclick="mostrarSeccion('info')">Información Institucional</a>
+<a href="#" onclick="mostrarSeccion('his')">Historia</a>
+<a href="#" onclick="mostrarSeccion('him')">Himno</a>
+<a href="#" onclick="mostrarSeccion('sim')">Símbolos y Valores</a>
+<a href="#" onclick="mostrarSeccion('mi')">Misión y Visión</a>
+<a href="#" onclick="mostrarSeccion('nor')">Normas de convivencia</a>
+<a href="#" onclick="mostrarSeccion('uni')">Uniforme</a>
+<a href="#" onclick="mostrarSeccion('juegos')">Juegos</a>
+<a href="#" onclick="mostrarSeccion('gal')">Galería de fotos</a>
+<a href="#" onclick="mostrarSeccion('con')">Contacto</a>
+</nav>
+
+
+<!-- Información Institucional (SE QUEDA IGUAL) -->
+<section id="info" style="display:block;">
+<h2>Información institucional</h2>
+<p>
+En el Colegio Dolores Sucre, ser estudiante es mucho más que asistir a clases; es formar parte de una comunidad con historia y corazón. Nuestra identidad se construye día a día en los pasillos, donde el respeto y la superación personal son el sello de cada joven que viste nuestro uniforme. 
+</p>
+<p>
+Creemos firmemente que conocer nuestras raíces nos da la fuerza para alcanzar el futuro. Aquí, cada estudiante aprende a valorar el legado de nuestra institución, desarrollando un sentido de pertenencia único que los acompaña toda la vida. No solo formamos académicos, cultivamos seres humanos íntegros que saben de dónde vienen y están listos para demostrar quiénes son ante el mundo.
+</p>
+<div class="contenido-centrado">
+<img src="info.jpg" alt="info" style="width: 100%; height: auto; max-width: 800px; margin: 20px auto;">
+</div>
+</section>
+
+
+
+<!-- Historia -->
+<section id="his">
+<h2>Historia del Colegio Dolores Sucre</h2>
+<p>
+El colegio Dolores Sucre se fundó el 5 de julio de 1950, durante la presidencia de Galo Plaza Lasso, mediante decreto N° 1108.
+La institución se creó como un colegio de bachillerato en humanidades modernas para señoritas teniendo como fundadores a:
+</p>
+<div class="contenido-centrado">
+<img src="creadores.jpg" alt="Creadores" style="width: 100%; max-width: 10000px;">
+</div>
+<br>
+<br>
+<p>
+La institución lleva el nombre de la destacada poetisa guayaquileña Dolores Sucre y Lavayen, en honor por su transcendental figura en el campo intelectual de la época.
+</p>
+<div class="contenido-centrado">
+<img src="nombre.jpg" alt="nombre" style="width: 400px;">
+</div>
+<br>
+<br>
+<p>
+<h2> Autores del himno del colegio Dolores Sucre</h2>
+<div style="display: flex; justify-content: space-between;">
+    <div style="width: 45%; padding: 20px;text-align: center;">
+      <p>
+Artista polaco, quien vino al Ecuador contratado por la<br>
+Casa de la Cultura Núcleo del Guayas. Compuso la música<br>
+del himno del colegio.
+      </p>
+<img src="pola.jpg" style="width: 200px;">
+      </div>
+    <div style="width: 45%; padding: 20px; text-align: center;">
+      <p>
+Poeta Enrique Segovia Antepara (Guayaquil 1901-1967) fue hijo<br>
+del destacado educador Nicolás Segovia. Escribió la letra del<br>
+ himno del colegio.
+    </p>
+    <img src="enriq.jpg" style="width: 200px;">
+    </div>
+</div>
+<br>
+<br>
+<p>
+El colegio tuvo como primera rectora a Srta. Emma Esperanza Ortiz Bermeo desde 1950-1966; quién fue designada por su destacada preparación académica y sus aportes en la gestión educativa. 
+Junto a la Srta. Emma estuvieron el Lcdo. Luis Aníbal Castillo Tapia y el Dr. Humberto Miranda Miranda, cómo los primeros profesores que estarían durante todo su tiempo de rectoría. 
+</p>
+<p>
+Su primer año lectivo (1950) desarrolló en unas aulas prestadas por la Facultad de Filosofía, Pedagogía y Letras de la Universidad de Guayaquil, ubicada en el edificio de la Sociedad Filantrópica del Guayas en las calles 9 de octubre y García Avilés.
+</p>
+<div class="contenido-centrado">
+    <img src="emma.jpg" alt="emma" style="width: 200px; margin-right: 20px;">
+<img src="uni.jpg" alt="uni" style="width: 450px;">
+</div>
+<br>
+<br>
+<p>
+Se puso en práctica el novedoso ensayo de la autodisciplina, que era un sistema observado en su viaje a Chile en febrero de 1949 a una Concentración de Maestros en la Universidad nacional de Santiago de Chile y que daba magníficos resultados. Este ensayo fue realizado por las alumnas del primer curso del año activo en 1950.
+</p>
+<p>
+El 13 de mayo de 1964, se suscribió el contrato de anteproyecto y dibujo de planos del edificio del colegio entre el Centro Regional de Construcciones Escolares para América latina representado por su director Sr. Gonzalo Abad Grijalva y Srta. Emma Esperanza Ortiz Bermeo. 
+</p>
+<p>
+El 9 de junio de 1964, se firmó la primera escritura del contrato de compra-venta del primer lote del terreno ubicado en el km. 5 1/2 vía a Daule, entre la Srta. Cecilia Gómez y las autoridades representantes del colegio. Este lote de terreno pertenecía a la hacienda Mapasingue.
+</p>
+<p>
+En 1969 se inicia el año lectivo en sus nuevas instalaciones, ubicadas en el km 5.5 de la vía Daule.
+El 10 de septiembre de 2011. El Jefe de Estado, Rafael correa, solicitó al ministerio de educación la elaboración de un cronograma para que todos los colegios fiscales del Ecuador se conviertan en mixtos y públicos.
+Por esta razón el colegio que antes era de señoritas y único en autodisciplina y autogestión pasó a ser un colegio mixto y depender directamente del estado.
+</p>
+<div class="contenido" style="display:flex;">
+    <img src="planos.jpg" alt="planos" style="width: 32%; margin-right: 2%;">
+    <img src="dolo.jpg" alt="dolo" style="width: 32%; margin-right: 2%;">
+    <img src="1969.jpg" alt="1969" style="width: 32%;">
+</div>
+<br>
+<br>
+<h2>Actualmente</h2>
+<p>
+La rectora del colegio Dolores Sucre es la PhD. Rita Amada Navarrete Ramirez y de vicerrectora a la Lcda. Lethy Gallegos Muñoz. Y esta institución cuenta con un número de 4000 estudiantes aproximadamente; 3000 son mujeres y 1000 son hombres.
+</p>
+<div class="contenido-centrado">
+<img src="actualidad.jpg" alt="actualidad">
+</div>
+</section>
+
+
+<!-- Himno -->
+<section id="him">
+  <h2>Himno del colegio Dolores Sucre</h2>
+<div class="contenido-centrado">
+  <h3>CORO</h3>
+  <div style="display:flex;justify-content: space-between;align-items: center";>
+    <img src="izq.jpg" style="width: 180px;margin-right: 20px;">
+  <p style="text-align: center; margin-bottom:20px; flex-grow: 1;">
+¡SURSUM CORDA! ¡Es la vida! ¡Es la Aurora!<br>
+¡Luz de Dios! ¡Plenitud del Ideal!<br>
+La sublime emoción redentora<br>
+¡Fluye… vibra… resuena triunfal!<br>
+Se hace música ardiente, impetuosa,<br>
+Que tiene algo de heroico creador<br>
+Y nos habla con lengua gloriosa<br>
+De la Patria y un mundo mejor…<br>
+</p>
+<img src="dere.jpg" style="width: 180px;margin-left: 20px;">
+  </div>
+  <div style="display: flex; justify-content: space-between;">
+    <div style="width: 45%; padding: 20px;">
+      <h3>I</h3>
+      <p>
+Una sed entrañable sentimos<br>
+De saber, de verdad, de virtud;<br>
+Y a este noble atributo rendimos,<br>
+Todo el fuego de la juventud.<br>
+Nos conforta e inspira Atenea,<br>
+Y en el diario y solemne ritual,<br>
+Son el libro, el estudio y la idea<br>
+Pan eterno y azul manantial.<br>
+<h3>II</h3>
+<p>
+En redor de la sacra bandera<br>
+De la Patria-sangre, oro y zafir;<br>
+Por amor a esa Patria que espera,<br>
+Por su pueblo, por su porvenir;<br>
+Nuestro anhelo de luz rubriquemos,<br>
+Y con cívica fe y decisión.<br>
+La conciencia y el alma formemos,<br>
+Para la obra de restauración.<br>
+</p>
+<h3>III</h3>
+<p>
+Hoy que acecha el odio y la guerra<br>
+Y sucumbe la fraternidad,<br>
+Seamos nuncio de paz en la tierra<br>
+Y reducto de gracia y bondad.<br>
+Altruismo es cultura suprema,<br>
+La más cierta civilización.<br>
+Que realce su limpio emblema,<br>
+La presencia de nuestro blasón.<br>
+</p>
+<h3>IV</h3>
+<p>
+La mujer es sonrisa y blandura;<br>
+Hay en ella de nido y de flor;<br>
+Y su ingenua y sutil contextura<br>
+Por instinto es urdimbre de amor…<br>
+Bien está su bregar, su conquista<br>
+De derechos, de acción, de equidad…<br>
+Bien está la mujer feminista,<br>
+Pero plena de feminidad.<br>
+</p>
+    </div>
+    <div style="width: 45%; padding: 20px;">
+      <h3>V</h3>
+      <p>
+Culto ansioso rendimos al Arte,<br>
+Que es belleza, armonía, emoción…<br>
+Y flamea nuestro azul estandarte.<br>
+Y se eleva nuestra alma en canción.<br>
+Preeminencia inefable, conjuro<br>
+Bienhechor, que nos hace sentir<br>
+La frente alta y el paso seguro<br>
+¡Y más honda la fe de vivir!<br>
+      </p>
+      <h3>VI</h3>
+      <p>
+Adentrarse en nuestra alma, inculcarnos<br>
+Postulados de honor, exaltar,<br>
+Nuestro yo femenil, prepararnos<br>
+Para el mundo, la vida, el hogar;<br>
+Tal la obra, patriótica, humana,<br>
+Del colegio. Sembrar promisor<br>
+De vendimias de un claro mañana<br>
+¡Y de un grande y soñado Ecuador!<br>
+      </p>
+      <h3>VII</h3>
+      <p>
+El hogar es el trono y el huerto<br>
+Y el santuario de toda mujer.<br>
+Su destino supremo y más cierto<br>
+Está allí, y su grandeza y poder.<br>
+Dignamente lo rija, templada<br>
+Para el noble y fecundo vivir,<br>
+Para la ardua labor encumbrada:<br>
+Fijar rumbos, fijar porvenir.<br>
+<h3>VIII</h3>
+<p>
+Contemplamos el Alba. Ya avanza<br>
+Su fulgor de gloriosa verdad.<br>
+Somos ricas de idea y esperanza;<br>
+Somos fuertes de fe y voluntad.<br>
+¡SURSUM CORDA! Hondo aliento divino<br>
+Nos impulsa. ¡Al estudio! ¡Al deber!<br>
+Prosigamos el largo camino…<br>
+En la vida hay que “ser o no Ser”.<br>
+</p>
+    </div>
+  </div>
+</div>
+</section>
+
+
+
+
+
+<!-- Simbolos/Valores -->
+<section id="sim">
+    <h2>Símbolos Institucionales</h2>
+  <h3 style="text-align: center;">Escudo del colegio</h3>
+  <div style="display: flex; justify-content: space-around; align-items: center;">
+    <img src="dibujo.jpg" alt="dibujo" style="width: 200px;">
+    <p style="text-align: center; margin: 0 20px;">
+    El dibujo original fue diseñado por el notable artista ecuatoriano Rafael Rivas,<br>
+    como una deferencia especial para el nuevo colegio, que orgullosamente luce tan <br>
+    bello emblema. Todo el diseño del logo es un conjunto simbólico de gran valor artístico.
+    </p>
+    <img src="escudo.jpg" alt="escudo" style="width: 200px;">
+  </div>
+    <div class="contenido-centrado">
+    <h3> Bandera del colegio</h3>
+    <img src="bandera.jpg" alt="bandera">
+    </div>
+    <br>
+    <br>
+    <h2>Valores Fundamentales</h2>
+    <div style="max-width: 80%; margin: 0 auto;">
+  <div style="display: flex; justify-content: space-between;">
+    <div style="width: 80%;">
+      <ul style="list-style-position: inside; padding-left: 0;">
+        <li style="margin-bottom: 20px;"><strong>RESPONSABILIDAD:</strong> Cada miembro de la comunidad escolar es responsable de sus acciones y contribuye al bienestar común. </li>
+        <li style="margin-bottom: 20px;"><strong>RESPETO:</strong> Valoramos la diversidad y la individualidad de cada miembro de nuestra comunidad , incluyendo docentes, estudiantes, personal administrativo y de mantenimiento. </li>
+        <li style="margin-bottom: 20px;"><strong>HONESTIDAD:</strong> Actuamos con integridad y transparencia en todas nuestras acciones.</li>
+        <li style="margin-bottom: 20px;"><strong>COMPROMISO:</strong>Nos comprometemos a trabajar juntos para alcanzar nuestros objetivos académicos<br> y personales. </li>
+      </ul>
+    </div>
+    <div style="width: 30%; display: flex; justify-content: center; align-items: center;">
+      <img src="valores.jpg" alt="Valores" style="width: 100%; height: auto;">
+    </div>
+  </div>
+</div>
+</section>
+
+
+
+<!-- Mision y Vision -->
+<section id="mi">
+<h2>Misión de la Institución</h2>
+<div class="contenido-centrado">
+<p>
+Formar bachilleres, en un contexto de equidad y respeto a sus derechos individuales y colectivos; al medio ambiente sustentable, como parte de la cultura del buen vivir, garantizar su desarrollo holístico, la práctica de las competencias de su especialidad, con capacidad para responder a los desafíos del sistema productivo público y privado; emprender en proyectos económicos y sociales, que mejoren la calidad de vida de la población y contribuyan con el desarrollo del país.
+</p>
+<br>
+<h2>Visión de la institución</h2>
+<p>
+Ser la institución educativa, líder en los procesos de innovación pedagógica y práctica de los principios del buen vivir, referente en los sistemas del control de calidad para la excelencia académica, comprometida con el desarrollo tecnológico y las demandas de la sociedad del conocimiento. 
+</p>
+</div>
+<div class="contenido-centrado">
+<img src="mision.jpg" alt="mision">
+</div>
+</section>
+
+<!-- Normas de Convivencia --> 
+<section id="nor">
+  <h2>Normas de convivencia</h2>
+  <div class="justify-content" style="padding: 0 90px;">
+    <ol>
+      <li style="margin-bottom: 20px;">En el colegio se promueve el respeto entre estudiantes, docentes, autoridades y personal administrativo, manteniendo siempre un trato cordial y educado.</li>
+      <li style="margin-bottom: 20px;">Los estudiantes deben cumplir con sus responsabilidades académicas, asistiendo a clases con puntualidad y participando activamente en las actividades escolares.</li>
+      <li style="margin-bottom: 20px;">El uso correcto del uniforme es obligatorio, ya que representa la identidad y el respeto hacia la institución.</li>
+      <li style="margin-bottom: 20px;">Todos los miembros de la comunidad educativa están comprometidos con el cuidado de las instalaciones, materiales y recursos del colegio.</li>
+      <li style="margin-bottom: 20px;">Dentro de la institución se debe utilizar un lenguaje adecuado, evitando expresiones ofensivas o actitudes que afecten la convivencia.</li>
+      <li style="margin-bottom: 20px;">Los conflictos que se presenten deben resolverse mediante el diálogo y el respeto, evitando cualquier tipo de violencia.</li>
+      <li style="margin-bottom: 20px;">El uso de dispositivos tecnológicos debe ser responsable y únicamente con fines educativos, respetando las normas establecidas.</li>
+      <li style="margin-bottom: 20px;">Se debe respetar y cumplir las indicaciones dadas por los docentes y autoridades del plantel.</li>
+      <li style="margin-bottom: 20px;">Se fomenta la solidaridad, el compañerismo y el apoyo mutuo para fortalecer un ambiente escolar armonioso.</li>
+      <li style="margin-bottom: 20px;">Cada estudiante es responsable de su comportamiento dentro y fuera del colegio, actuando de manera correcta y responsable.</li>
+    </ol>
+  </div>
+  <div class="contenido-centrado">
+    <img src="normas.jpg" alt="normas" style="width: 80%;">
+  </div>
+</section>
+
+<!-- Uniforme -->
+<section id="uni">
+<h2>Vestido blanco</h2>
+<br>
+  <div style="display: flex; flex-wrap: wrap; justify-content: center;">
+  <img src="imagen1.jpg" alt="Imagen 1" style="width: 30%;">
+  <img src="imagen2.jpg" alt="Imagen 2" style="width: 30%;">
+</div>
+<br>
+<div style="display: flex; justify-content: center;">
+  <img src="imagen3.jpg" alt="Imagen 3" style="width: 30%; height: 70%; margin: auto 0;">
+  <img src="imagen4.jpg" alt="Imagen 4" style="width: 30%; height: 70%; margin: auto 0;">
+</div>
+  <br>
+  <br>
+<div style="display: flex; justify-content: center;">
+  <div style="display: flex; flex-direction: column; align-items: center; width: 30%; margin: 10px;">
+    <h2>Uniforme de hombres</h2>
+    <img src="diario.jpg" alt="diario" style="width: 100%;">
+  </div>
+  <div style="display: flex; flex-direction: column; align-items: center; width: 30%; margin: 10px;">
+    <h2>Uniforme Diario</h2>
+    <img src="fisica.jpg" alt="fisica" style="width: 100%;">
+  </div>
+</div>
+<br>
+<br>
+<div style="text-align: center;">
+  <h2>Significado del vestido </h2>
+</div>
+<div style="display: flex; justify-content: space-between;">
+  <div style="width: 60%;">
+<p>
+El Uniforme fue creado como Distintivo y Único en su clase. Este uniforme consta de tres partes:<br> 1) La parte del vestido para representar a la dama que es y debe ser. <br> 2) Las Alas en representación de la paloma blanca que representa la paz, amor y armonía.<br> 3) Los detalles como medias, zapatos y moños blancos para dar más realce al uniforme para ser<br> diferente y único ante los demás.
+</p>
+<p>
+ Por lo tanto el uniforme en sí representa La pureza, la castidad y la inocencia de las señoritas en su etapa <br>de adolescencia y juventud. Representa la Reflexión y Perfección en su manera de actuar y concebir cada situación. El color blanco también es símbolo de seriedad, tranquilidad y sobre todo confianza. Y se le atribuyen aspectos tan positivos como la calma, la serenidad, la libertad e incluso la infinidad.   
+</p>
+<p>
+El Color blanco en el uniforme lo hace único y diferente al resto de alumnas de otros colegios.
+</p>
+</div>
+ <div style="width: 40%; display: flex; justify-content: center; align-items: center;">
+    <img src="vestido.jpg" alt="vestido" style="width: 500px; height: 270px;">
+ </div>
+</div>
+</section>
+
+
+<!-- JUEGOS -->
+<section id="juegos">
+  <h2 style="text-align: center;">Juegos Interactivos</h2>
+  <div style="text-align: center;">
+    <p>Puedes reforzar tus conocimientos mediante estos juegos educativos.</p>
+    <div style="display: flex; justify-content: center; align-items: center; flex-wrap: wrap;">
+      <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" allowfullscreen width="450" height="600" frameborder="0" src="https://es.educaplay.com/juego/27346213-sitio_web_para_identidad_institucional.html"></iframe>
+        <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" allowfullscreen width="450" height="600" frameborder="0" src="https://es.educaplay.com/juego/27659241-identidad_institucional_del_colegio.html" style="margin: 10px;"></iframe>                                                                                                           
+      <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" allowfullscreen width="450" height="600" frameborder="0" src="https://es.educaplay.com/juego/27659275-empareja_conceptos_para_la_identidad_institucional.html" style="margin: 10px;"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- Galeria de fotos -->
+<section id="gal">
+<h2>Galería de fotos</h2>
+<div class="galeria">
+<img src="galeria1.jpg" alt="Galeria1">
+<img src="galeria2.jpg" alt="Galeria2">
+<img src="galeria3.jpg" alt="Galeria3">
+<img src="galeria4.jpg" alt="Galeria4">
+<img src="galeria5.jpg" alt="Galeria5">
+<img src="galeria6.jpg" alt="Galeria6">
+<img src="galeria7.jpg" alt="Galeria7">
+<img src="galeria8.jpg" alt="Galeria8">
+<img src="galeria9.jpg" alt="Galeria9">
+<img src="galeria10.jpg" alt="Galeria10">
+<img src="galeria11.jpg" alt="Galeria11">
+<img src="galeria12.jpg" alt="Galeria12">
+<img src="galeria13.jpg" alt="Galeria13">
+<img src="galeria14.jpg" alt="Galeria14">
+<img src="galeria15.jpg" alt="Galeria15">
+<img src="galeria16.jpg" alt="Galeria16">
+<img src="galeria17.jpg" alt="Galeria17">
+<img src="galeria18.jpg" alt="Galeria18">
+<img src="galeria19.jpg" alt="Galeria19">
+<img src="galeria20.jpg" alt="Galeria20">
+<img src="galeria21.jpg" alt="Galeria21">
+<img src="galeria22.jpg" alt="Galeria22">
+<img src="galeria23.jpg" alt="Galeria23">
+<img src="galeria24.jpg" alt="Galeria24">
+<img src="galeria25.jpg" alt="Galeria25">
+<img src="galeria26.jpg" alt="Galeria26">
+<img src="galeria27.jpg" alt="Galeria27">
+<img src="galeria28.jpg" alt="Galeria28">
+<img src="galeria29.jpg" alt="Galeria29">
+<img src="galeria30.jpg" alt="Galeria30">
+<img src="galeria31.jpg" alt="Galeria31">
+<img src="galeria32.jpg" alt="Galeria32">
+<img src="galeria33.jpg" alt="Galeria33">
+<img src="galeria34.jpg" alt="Galeria34">
+<img src="galeria35.jpg" alt="Galeria35">
+<img src="galeria36.jpg" alt="Galeria36">
+<img src="galeria37.jpg" alt="Galeria37">
+<img src="galeria38.jpg" alt="Galeria38">
+<img src="galeria39.jpg" alt="Galeria39">
+<img src="galeria40.jpg" alt="Galeria40">
+<img src="galeria41.jpg" alt="Galeria41">
+<img src="galeria42.jpg" alt="Galeria42">
+<img src="galeria43.jpg" alt="Galeria43">
+<img src="galeria44.jpg" alt="Galeria44">
+<img src="galeria45.jpg" alt="Galeria45">
+</div>
+</section>
+
+<!-- Contactos -->
+<section id="con">
+<h2 style="text-align: left;">Facebook</h2>
+<a href="https://www.facebook.com/share/1DixewnWCJ/">Unidad Educativa Fiscal Dolores Sucre</a>
+</section>
+</div>
+</body>
+</html>
